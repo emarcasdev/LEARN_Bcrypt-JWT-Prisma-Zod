@@ -1,0 +1,25 @@
+{
+  "name": "vigo-coworking",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "version": "1.0.0",
+  "scripts": {
+    "back": "npm --workspace=apps/backend start",
+    "desktop": "npm run --workspace=apps/desktop start:electron",
+    "mobile": "npm --workspace=apps/mobile start",
+    "dev": "npm run back & npm run desktop"
+  },
+  "devDependencies": {
+    "@types/react": "~19.1.10",
+    "electron": "^40.2.1",
+    "electron-builder": "^26.7.0",
+    "electron-vite": "^5.0.0"
+  },
+  "overrides": {
+    "prisma": "6.19.2",
+    "@prisma/client": "6.19.2"
+  }
+}

@@ -1,0 +1,87 @@
+.overlay {
+    position: fixed;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 16px;
+    z-index: 100;
+}
+
+.modal {
+    width: 100%;
+    max-width: 550px;
+    background-color: #fff;
+    border-radius: 15px;
+    border: 1px solid #c4c4c4;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+}
+
+.modal-header {
+    padding: 18px;
+    border-bottom: 1px solid #c4c4c4;
+}
+
+.modal-title {
+    font-size: 18px;
+    font-weight: 700;
+    color: #272727;
+}
+
+.modal-body {
+    padding: 10px 18px;
+}
+
+.modal-message {
+    font-size: 16px;
+    color: #2c2c2c;
+}
+
+.modal-actions {
+    padding: 10px 18px;
+    border-top: 1px solid #c4c4c4;
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+}
+
+.btn-accept {
+    padding: 10px 20px;
+    border-radius: 10px;
+    border: none;
+    background-color: #007bff;
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn-accept:hover {
+    opacity: 0.6;
+}
+
+.btn-cancel {
+    padding: 10px 20px;
+    border-radius: 10px;
+    border: none;
+    background-color: transparent;
+    color: #2c2c2c;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn-cancel:hover {
+    background-color: #c00101;
+    color: #fff;
+    opacity: 0.6;
+}
+
